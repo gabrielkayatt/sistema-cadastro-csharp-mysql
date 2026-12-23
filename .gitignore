@@ -1,0 +1,29 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.cache
+*.log
+
+# Credenciais e conexão local
+Classes/Conexao.cs
+.env
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
